@@ -4,6 +4,8 @@ const coin = document.getElementById("coin");
 const copyNumber = document.getElementById("copy-number");
 const callHistoryContainer = document.getElementById("call-history");
 const clearHistoryBtn = document.getElementById("clear-history-btn");
+const langTranslate = document.getElementById("language");
+const headingTranslate = document.getElementById("heading");
 
 function card(iconPath, cardTitle, cardCaption, emergencyNum, tag) {
   return `
@@ -74,9 +76,9 @@ function card(iconPath, cardTitle, cardCaption, emergencyNum, tag) {
         `;
 }
 
-function cardInput() {
+function cardInput(cardData) {
   let allCard = "";
-  emergencyService.forEach((value) => {
+  cardData.forEach((value) => {
     allCard += card(
       value.icon,
       value.title,
@@ -98,6 +100,7 @@ function toggleLike(e) {
   likeCount.innerText = data.likes;
 }
 
+// Emergency Copy button Function
 function hotlineCopyNumber(e) {
   const cardContainer = e.parentElement.parentElement;
   const hotline = cardContainer.querySelector("#hotline-num").innerText;
@@ -108,6 +111,7 @@ function hotlineCopyNumber(e) {
   });
 }
 
+// Reduce Coin function
 function hotline(e) {
   const cardContainer = e.parentElement.parentElement;
   const title = cardContainer.querySelector("#card-title").innerText;
@@ -132,6 +136,7 @@ function hotline(e) {
   addCallHistory();
 }
 
+// Call History section function
 function addCallHistory() {
   let allHistory = "";
   callHistory.forEach((value) => {
@@ -157,5 +162,16 @@ clearHistoryBtn.addEventListener("click", function () {
   addCallHistory();
 });
 
-cardInput();
+langTranslate.addEventListener("click", function (e) {
+  if (langTranslate.checked) {
+    cardInput(emergencyServiceEn);
+    headingTranslate.innerText = "Emergency Service Directory";
+  } else {
+    cardInput(emergencyService);
+    headingTranslate.innerText = "জরুরি সেবা ডিরেক্টরি";
+  }
+  console.log(langTranslate.checked);
+});
+
+cardInput(emergencyService);
 addCallHistory();
