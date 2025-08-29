@@ -8,3 +8,7 @@
   font-family: "Roboto", sans-serif;
 }
 
+.responsive-heading {
+  font-weight: 600;
+  font-size: clamp(1rem, calc(5vw + 1rem), 2.2rem);
+}

@@ -22,12 +22,12 @@
       referrerpolicy="no-referrer"
     />
   </head>
-  <body class="hind-font w-[100vw] m-auto bg-[#f5fff6]">
+  <body class="hind-font m-auto bg-[#f5fff6]">
     <!-- NavBar Section Start Here -->
     <header class="py-6 px-[60px] bg-white">
-      <nav class="flex justify-between items-center">
+      <nav class="flex flex-col md:flex-row justify-between items-center">
         <!-- NavBar Left Side -->
-        <div id="" class="flex items-center gap-4">
+        <div id="" class="flex items-center mb-4 gap-4">
           <div class="h-[60px] w-[60px]">
             <img src="./assets/logo.png" alt="" class="w-full h-full" />
           </div>
@@ -38,25 +38,25 @@
         </div>
 
         <!-- NavBar Right Side -->
-        <div id="" class="flex gap-5">
+        <div id="" class="flex gap-4">
           <div
-            class="roboto-font flex items-center bg-[#41ff6b1a] gap-4 rounded-[50px] px-9 py-3"
+            class="roboto-font flex items-center bg-[#41ff6b1a] gap-4 rounded-[50px] sm:px-9 px-4 py-3"
           >
             <span id="like-count" class="font-black">0</span>
-            <div class="h-[30px]">
+            <div class="h-[30px] w-[30px]">
               <img src="./assets/heart.png" alt="" class="w-full h-full" />
             </div>
           </div>
           <div
-            class="roboto-font flex items-center bg-[#41ff6b1a] gap-4 rounded-[50px] px-9 py-3"
+            class="roboto-font flex items-center bg-[#41ff6b1a] gap-4 rounded-[50px] sm:px-9 px-4 py-3"
           >
             <span id="coin" class="font-black">100</span>
-            <div class="h-[30px]">
+            <div class="h-[30px] w-[30px]">
               <img src="./assets/coin.png" alt="" class="w-full h-full" />
             </div>
           </div>
           <div
-            class="roboto-font flex items-center bg-[#00A63E] gap-4 rounded-[50px] px-9 py-3 text-white font-semibold"
+            class="roboto-font flex items-center bg-[#00A63E] gap-4 rounded-[50px] sm:px-9 px-4 py-3 text-white font-semibold"
           >
             <span id="copy-number" class="font-black">0</span>
             <span class="">Copy</span>
@@ -73,25 +73,25 @@
         <img src="./assets/logo-dark.png" alt="" class="h-full w-full" />
       </div>
       <div class="text-white">
-        <h1 class="font-semibold text-[2.5rem]">জরুরি সেবা ডিরেক্টরি</h1>
-        <p>
+        <h1 class="responsive-heading">জরুরি সেবা ডিরেক্টরি</h1>
+        <p class="px-5">
           Government Emergency Services at Your Fingertip – A Project by
           Government of the People’s Republic of Bangladesh
         </p>
       </div>
     </section>
     <!-- Main Section Start Here -->
-    <main class="w-11/12 mx-auto py-12 grid grid-cols-12 gap-[30px]">
+    <main class="w-11/12 mx-auto py-12 grid grid-cols-12 gap-5">
       <!-- Emergency Hotline Card Section Start Here -->
       <section
         id="card-container"
-        class="card-section roboto-font col-span-9 grid grid-cols-3 grid-flow-row gap-[30px]"
+        class="card-section roboto-font grid grid-cols-[repeat(auto-fit,_minmax(340px,_1fr))] col-span-12 md:col-span-7 lg:col-span-9 gap-5 order-2"
       ></section>
 
       <!-- History Section Start Here -->
       <aside
         id=""
-        class="history-section shadow-md bg-white rounded-xl col-span-3 p-6"
+        class="history-section shadow-md bg-white rounded-xl col-span-12 md:col-span-5 lg:col-span-3 p-6 md:order-2"
       >
         <div class="flex justify-between items-center">
           <h3 class="roboto-font font-medium text-[1.25rem]">
